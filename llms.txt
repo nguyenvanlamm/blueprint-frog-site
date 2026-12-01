@@ -1,0 +1,15 @@
+# Blueprint Frog
+
+> Blueprint Frog is a one-thumb precision game for iPhone in which the dive is called before it is made: you pick a plan card that states an exact number of half-turns, then leap from a reed and have to enter the pond with exactly that. It is coming soon to the App Store. No ads, no tracking, no account.
+
+Facts: 48 hand-built plates in four folios (Still Pond, Drifting Pads, Tall Reeds, Breeze), five dives a plate, three stars to earn, and a Daily Plate that is the same for every player. Folio 1 (12 plates) and the Daily Plate are free. In-app purchases: The full set (folios 2 to 4, paid once), Daily archive (the Daily Plates of the last 30 days, paid once), Booster tin (4 Redraw, 4 Slow Shutter, 4 Blotter, used up as you play). The game plays offline and saves progress on the device only.
+
+## Pages
+
+- [Blueprint Frog](https://nguyenvanlamm.github.io/blueprint-frog-site/index.html.md): what the game is, how a dive works, the folios, what is free and what is sold, questions and answers
+- [Support](https://nguyenvanlamm.github.io/blueprint-frog-site/support.html.md): contact, how to play, purchases and Restore, progress, sound
+- [Privacy Policy](https://nguyenvanlamm.github.io/blueprint-frog-site/privacy.html.md): what stays on the device and what the game never does
+
+## Optional
+
+- [Everything in one file](https://nguyenvanlamm.github.io/blueprint-frog-site/llms-full.txt): the three pages as plain text

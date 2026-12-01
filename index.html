@@ -4,8 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blueprint Frog: call the dive, then make it</title>
-<meta name="description" content="Blueprint Frog is a one-thumb precision game for iPhone. Pick a plan card, leap from the reed and enter the pond with exactly the half-turns you called. No ads, no tracking.">
+<meta name="description" content="Blueprint Frog is a one-thumb precision game for iPhone: pick a plan card, then enter the pond with exactly the half-turns you called. No ads, no tracking.">
 <link rel="canonical" href="https://nguyenvanlamm.github.io/blueprint-frog-site/">
+<link rel="alternate" type="text/markdown" href="index.html.md" title="This page as Markdown">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Summary for AI assistants">
 <meta name="theme-color" content="#0C2F5A">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
@@ -16,7 +18,89 @@
 <meta property="og:image" content="https://nguyenvanlamm.github.io/blueprint-frog-site/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Blueprint Frog: a white frog, tucked in mid-air above a pond, drawn like a blueprint in Prussian blue with one yellow wedge at the water.">
+<meta property="og:site_name" content="Blueprint Frog">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blueprint Frog: call the dive, then make it">
+<meta name="twitter:description" content="A one-thumb precision game for iPhone. Pick a plan card, then enter the pond with exactly the half-turns you called.">
+<meta name="twitter:image" content="https://nguyenvanlamm.github.io/blueprint-frog-site/og-image.png">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["VideoGame", "MobileApplication"],
+      "@id": "https://nguyenvanlamm.github.io/blueprint-frog-site/#game",
+      "name": "Blueprint Frog",
+      "url": "https://nguyenvanlamm.github.io/blueprint-frog-site/",
+      "description": "A one-thumb precision game for iPhone in which the dive is called before it is made: pick a plan card that states an exact number of half-turns, leap from the reed, and enter the pond with exactly that.",
+      "image": "https://nguyenvanlamm.github.io/blueprint-frog-site/og-image.png",
+      "screenshot": [
+        "https://nguyenvanlamm.github.io/blueprint-frog-site/assets/shot-air.webp",
+        "https://nguyenvanlamm.github.io/blueprint-frog-site/assets/shot-cards.webp",
+        "https://nguyenvanlamm.github.io/blueprint-frog-site/assets/shot-home.webp"
+      ],
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS",
+      "gamePlatform": "iPhone",
+      "genre": ["Action", "Casual"],
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": 1,
+      "inLanguage": "en",
+      "isFamilyFriendly": true,
+      "creativeWorkStatus": "Coming soon",
+      "featureList": [
+        "48 hand-built plates in four folios",
+        "A Daily Plate, the same for every player",
+        "Plan cards: call the number of half-turns before the dive",
+        "No ads, no tracking, no account",
+        "Plays offline"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nguyenvanlamm.github.io/blueprint-frog-site/#site",
+      "name": "Blueprint Frog",
+      "url": "https://nguyenvanlamm.github.io/blueprint-frog-site/",
+      "inLanguage": "en",
+      "about": { "@id": "https://nguyenvanlamm.github.io/blueprint-frog-site/#game" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nguyenvanlamm.github.io/blueprint-frog-site/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Blueprint Frog free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The first 12 plates and the Daily Plate are free, and nothing in them needs a purchase. The other three folios are one purchase, paid once." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there ads?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The game has no ads, no tracking and no account. See the privacy policy." }
+        },
+        {
+          "@type": "Question",
+          "name": "What do the boosters do?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Redraw deals three other cards for a dive. Slow Shutter slows the last part of a dive. Blotter wipes one blot. You get them for first three-star plates, finished folios and the Daily Plate, or from the booster tin." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it need a connection?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The game plays offline and your progress is saved on your device. Only the Print shop talks to the App Store." }
+        },
+        {
+          "@type": "Question",
+          "name": "When is it out?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The game is being prepared for the App Store, for iPhone. This page will carry the link when it is live." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preload" href="assets/fonts/schibsted-grotesk-800.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
@@ -26,10 +110,11 @@
 <header class="rail">
   <a href="./" aria-label="Blueprint Frog, home"><img src="assets/icon-192.png" width="36" height="36" alt=""></a>
   <nav aria-label="Sections">
-    <a href="#dive">01</a>
-    <a href="#plates">02</a>
-    <a href="#price">03</a>
-    <a href="#faq">04</a>
+    <a href="#dive" aria-label="01, how a dive works" title="How a dive works">01<span> Dive</span></a>
+    <a href="#plates" aria-label="02, the plates and folios" title="The plates and folios">02<span> Plates</span></a>
+    <a href="#price" aria-label="03, what is free and what is sold" title="What is free, what is sold">03<span> Price</span></a>
+    <a href="#faq" aria-label="04, questions" title="Questions">04<span> FAQ</span></a>
+    <a href="support.html" title="Support">Help</a>
   </nav>
   <span class="spine" aria-hidden="true">BLUEPRINT FROG / PLATE 00</span>
 </header>
@@ -47,7 +132,7 @@
           <a class="button" href="#dive">See how a dive works <span class="arrow" aria-hidden="true">→</span></a>
           <span class="stamp">Coming soon · App Store</span>
         </div>
-        <p class="mono facts">No ads. No tracking. No account.</p>
+        <p class="mono facts">Not out yet: this page will carry the App Store link. No ads. No tracking. No account.</p>
       </div>
       <figure class="phone">
         <img src="assets/shot-air.webp" srcset="assets/shot-air-390.webp 390w, assets/shot-air.webp 780w" sizes="(max-width: 860px) 80vw, 314px" width="780" height="1688" alt="Plate 14 of Blueprint Frog: the frog, tucked, has made 2 of the 4 half-turns it called and is falling toward the gap between two lily pads." fetchpriority="high">
@@ -101,7 +186,7 @@
       <div class="head"><h2 id="plates-h">48 plates, and one more every day</h2><span class="mono">02 · the folios</span></div>
       <div class="split">
         <div>
-          <p class="lede">Each plate is five dives and takes a minute or two. Every plate is built by hand and has three stars to earn, and the lean it allows tightens as a folio goes on.</p>
+          <p class="lede">A plate is one level: five dives, a minute or two. Every plate is built by hand and has three stars to earn, and the lean it allows tightens as a folio goes on.</p>
           <div class="folios">
             <div><b>01</b><span>Still Pond</span><span class="mono">a gap that stays put</span></div>
             <div><b>02</b><span>Drifting Pads</span><span class="mono">a gap that slides</span></div>
@@ -143,12 +228,20 @@
     </div>
   </section>
 
+  <section class="closing" aria-labelledby="closing-h">
+    <div class="column narrow">
+      <h2 id="closing-h">Blueprint Frog</h2>
+      <p class="lede">Call the dive. Then make it. Coming soon to the App Store, for iPhone.</p>
+      <p class="mono" style="margin-top:18px"><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="#main">Back to the top</a></p>
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="column">
     <span class="mono">Blueprint Frog · Call the dive. Then make it.</span>
-    <span class="mono"><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></span>
+    <span class="mono"><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="index.html.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></span>
   </div>
 </footer>
 </div>

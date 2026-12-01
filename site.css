@@ -63,6 +63,13 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .rail nav a:hover, .rail nav a[aria-current] { color: var(--sun); border-left-color: var(--sun); background: rgba(255, 212, 71, 0.1); }
 
+/* In the margin a section link is its number; its word shows where there is room (the phone bar). */
+.rail nav a span { display: none; }
+.stamp { cursor: default; }
+.closing h2 { font-size: clamp(32px, 5vw, 48px); }
+.closing .lede { margin-top: 10px; }
+footer a { display: inline-block; padding: 12px 2px; }
+
 .page { margin-left: var(--rail); }
 .column { max-width: 1040px; margin: 0 auto; padding: 0 28px; }
 .column.narrow { max-width: 720px; }
@@ -171,7 +178,9 @@ footer a { color: var(--pale); }
   .rail { position: static; width: auto; flex-direction: row; padding: 10px 16px; border-right: 0; border-bottom: 1px solid var(--hair); }
   .rail .spine { display: none; }
   .rail nav { flex-direction: row; width: auto; }
-  .rail nav a { padding: 0 12px; border-left: 0; border-bottom: 3px solid transparent; }
+  .rail nav a { padding: 0 7px; border-left: 0; border-bottom: 3px solid transparent; font-size: 12px; white-space: nowrap; }
+  .rail nav a span { display: inline; color: var(--pale); }
+  .phone { width: min(100%, 250px); }
   .rail nav a:hover, .rail nav a[aria-current] { border-bottom-color: var(--sun); }
   .column { padding: 0 20px; }
   section { padding: 52px 0; }
