@@ -1,0 +1,156 @@
+# Blueprint Frog: the whole site as plain text
+
+> The landing page, the support page and the privacy policy of the iPhone game Blueprint Frog, one after another. Source: https://nguyenvanlamm.github.io/blueprint-frog-site/
+
+---
+
+<!-- index.html.md -->
+
+# Blueprint Frog: call the dive, then make it
+
+Blueprint Frog is a one-thumb precision game for iPhone. Pick a plan card, leap from the reed, and enter the pond with exactly the half-turns you called. It is coming soon to the App Store. No ads. No tracking. No account.
+
+## A dive is a promise
+
+- **Three cards, one promise.** Before every dive you choose one of three plan cards. Each states an exact number of half-turns and the ink it pays. Harder cards pay more.
+- **Hold to tuck, release to stretch.** Tucked, the frog spins fast. Stretched, it turns slowly. One thumb on the glass is the whole control.
+- **Ink only when it is as drawn.** Match the card and the plate takes your ink. One half-turn too many or too few is a blot, and three blots spoil the plate.
+
+## How a dive works
+
+1. **Call it.** Tap one of the three plan cards. A safe 2 for 2 ink, or a 4 for 6: the risk is your call.
+2. **Aim.** Hold to crouch. A longer hold leaps farther. Release when the yellow marker is in the gap.
+3. **Turn.** In the air, hold to tuck and release to stretch. The count on the plate shows each half-turn as you make it.
+4. **Enter.** Meet the water stretched and straight, inside the lean the plate allows, in the gap between the lily pads.
+
+The rules are on the plate: the lean allowed is drawn at the water, and each verdict says what to change.
+
+## 48 plates, and one more every day
+
+A plate is one level: five dives, a minute or two. Every plate is built by hand and has three stars to earn, and the lean it allows tightens as a folio goes on.
+
+| Folio | Name | What changes |
+|---|---|---|
+| 01 | Still Pond | a gap that stays put |
+| 02 | Drifting Pads | a gap that slides |
+| 03 | Tall Reeds | up to 6 half-turns |
+| 04 | Breeze | wind that changes the spin |
+
+The Daily Plate is one new plate each day, the same for every player. The game is printed like a cyanotype: Prussian blue, white, and one sun-yellow stamp.
+
+## What is free, what is sold
+
+| | What you get | |
+|---|---|---|
+| Folio 1 and the Daily Plate | Still Pond: 12 plates, and a new Daily Plate every day | free |
+| The full set | Folios 2 to 4: 36 more plates | pay once |
+| Daily archive | Print any Daily Plate of the last 30 days again | pay once |
+| Booster tin | 4 Redraw, 4 Slow Shutter and 4 Blotter. You also earn boosters by playing | used up as you play |
+
+No ads, no timers, no coins. Prices are shown in the game by the App Store.
+
+## Questions
+
+**Is Blueprint Frog free?** The first 12 plates and the Daily Plate are free, and nothing in them needs a purchase. The other three folios are one purchase, paid once.
+
+**Are there ads?** No. The game has no ads, no tracking and no account.
+
+**What do the boosters do?** Redraw deals three other cards for a dive. Slow Shutter slows the last part of a dive. Blotter wipes one blot. You get them for first three-star plates, finished folios and the Daily Plate, or from the booster tin.
+
+**Does it need a connection?** No. The game plays offline and your progress is saved on your device. Only the Print shop talks to the App Store.
+
+**When is it out?** The game is being prepared for the App Store, for iPhone. The landing page will carry the link when it is live.
+
+## More
+
+- [Support](https://nguyenvanlamm.github.io/blueprint-frog-site/support.html.md)
+- [Privacy Policy](https://nguyenvanlamm.github.io/blueprint-frog-site/privacy.html.md)
+- [The page itself](https://nguyenvanlamm.github.io/blueprint-frog-site/)
+
+---
+
+<!-- support.html.md -->
+
+# Blueprint Frog Support
+
+Call the dive. Then make it.
+
+## Contact
+
+Write to lamnv260398@gmail.com (subject: Blueprint Frog). Please say which iPhone you play on and, if it is about a plate, its number.
+
+## How to play
+
+- **Call the dive.** Tap one of the plan cards. It states how many half-turns you promise and the ink it pays.
+- **Aim.** Hold to crouch; a longer hold leaps farther. Release when the yellow marker is in the gap between the lily pads.
+- **Turn.** In the air, hold to tuck and spin fast, release to stretch and slow down.
+- **Enter.** Meet the water stretched, inside the lean drawn at the water, with exactly the half-turns of your card. That is "As drawn" and pays the card's ink; a nearly vertical entry is a "Clean line" and pays one more.
+- **Blots.** Any other dive is a blot and pays nothing. Three blots spoil the plate, and you start it again. Five dives with enough ink print the plate.
+- **Boosters.** Redraw deals three other cards, Slow Shutter slows the last part of a dive, Blotter wipes one blot. The first tap on a booster says what it does; the second uses one.
+
+The same rules are in the game under Settings → How to play.
+
+## Purchases
+
+Folio 1 and the Daily Plate are free. The full set opens folios 2 to 4 and the Daily archive opens the Daily Plates of the last 30 days; each is paid once. The Booster tin adds 4 of each booster and is used up as you play, so it is not restored.
+
+Bought something before, or on another device with the same Apple Account? Open Settings → Restore purchases, or the same row at the bottom of the Print shop.
+
+A purchase that is waiting for approval (Ask to Buy) arrives by itself once it is approved. Refunds are handled by Apple at reportaproblem.apple.com.
+
+## Progress
+
+Progress is saved on the device only. It is not synced between devices, and it is removed if you delete the app.
+
+## Sound
+
+Sound is switched in Settings → Sound. The game follows the iPhone's silent switch and plays alongside your own music.
+
+## Privacy
+
+No ads, no tracking, no account: read the [privacy policy](https://nguyenvanlamm.github.io/blueprint-frog-site/privacy.html.md). The same policy is in the game under Settings → Privacy.
+
+---
+
+<!-- privacy.html.md -->
+
+# Blueprint Frog Privacy Policy
+
+Last updated 1 December 2026.
+
+Blueprint Frog is a precision game for iPhone. It does not ask who you are, and it does not sell any data about you.
+
+## What stays on your device
+
+- Your progress: the stars of each plate, the stars of the Daily Plates you printed, and your booster stock.
+- Your settings: Sound on or off.
+- Whether you have bought The full set or the Daily archive, and the App Store's transaction numbers of the booster tins already delivered, so that none is counted twice.
+
+This is stored on your device only. Deleting the app removes it.
+
+## What we do not do
+
+- No account or sign-in.
+- No advertising and no ad networks.
+- No analytics, crash reporting or tracking of any kind.
+- No access to your contacts, photos, location, camera or microphone.
+
+## Purchases
+
+Folio 1 (12 plates) and the Daily Plate are free. Purchases are handled entirely by the App Store under its own privacy policy. We receive no payment details; the game only learns from the store which purchases exist.
+
+## Children
+
+The game collects no personal information from anyone, including children.
+
+## This website
+
+This site sets no cookies and uses no analytics. Its fonts and images are served from the site itself. It is hosted on GitHub Pages, which may log visits as described in GitHub's own privacy statement.
+
+## Changes
+
+If this policy changes, the new version will be posted on this page with a new date.
+
+## Questions
+
+Write to us through [Blueprint Frog support](https://nguyenvanlamm.github.io/blueprint-frog-site/support.html.md).
